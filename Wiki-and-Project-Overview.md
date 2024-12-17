@@ -63,6 +63,6 @@ ___
 
 # How to contribute:
 
-If you have information not found in this project and would be willing to add it, feel free to do so by creating an issue or PR.  Try to stick to the template above whenever possible.  
+If you have information not found in this project and would be willing to add it, feel free to do so by creating an issue or editing the wiki directly.  Try to stick to the template above whenever possible.  
 
 If you have general questions, management suggestions, project scope improvement thoughts, etc - make a discussion post.  
