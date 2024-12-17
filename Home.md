@@ -6,7 +6,7 @@ This guide is not officially endorsed by any other groups, parties, entities, pr
 
 In other words, don't complain to other project leaders about advice, configs, or other information that you read about here.  This guide exists to strengthen what this community can offer, not to be a burden to anyone or any part of it.  Any issues with this project should be raised within this project.
 
-___
+
 
 # What to expect
 
@@ -59,7 +59,7 @@ Additional information:
 
 Exact formatting may change over time, with some cameras containing additional information when compared to others.  The general idea is that it should be a repository for information that can help anyone at any time.  
 
-___
+
 
 # How to benefit from this project:
 
@@ -69,7 +69,7 @@ More [intermediate information is available here.](https://github.com/rowskilled
 
 If you just want to see the index of camera information, you can find the bulk of [information for specific cameras here.](https://github.com/rowskilled14/IP-Cameras-Guide-and-Documentation/wiki/Camera-Information)  This section aims to document anything and everything notable for every IP Camera out there.  You can help us contribute with your camera's information (read below).  
 
-___
+
 
 # How to contribute to this project:
 
