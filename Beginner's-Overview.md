@@ -24,7 +24,11 @@ Different features which categorize some cameras more appropriately than form fa
   * These cameras can come in most any form factor, but are most common in bullet cameras.  While they share the Z in PTZ, they don't share the use case at all.  These cameras have an optical zoom, but aren't intended to be adjusted in real time or automatically.  Think of it as a fixed zoom camera where you get to pick the focal length once it's in your hands.  They are sometimes called Varifocal, Varizoom, or similar terms.  There's no substitute for optical zoom when it is required.  These cameras can make great dedicated License Plate Readers (LPRs) and serve similar use cases well.
 
 
-## Connectivity
+## Connectivity and Networking
+
+### Basic networking information
+IPs vs MACs, Switch, Router, intranet vs internet, short discussion of security with link to more detailed info in Intermediate
+
 
 ### Connectivity on the Physical Layer
 Connectivity options for cameras
@@ -44,4 +48,22 @@ Most IP cameras offer [RTSP streams.](https://en.wikipedia.org/wiki/Real-Time_St
 
 These protocols are typically supported by most modern media players, such as MPV (plus frontends like SMPlayer, ImPlay, mpv.net, etc) and VLC.  You can test this yourself by parsing the complete RTSP URL as a file/path, or using the, "Network Stream" / "Open URL" etc features within your chosen media player.  
 
+You'll use one of these streams to connect to your IP Camera for NVR purposes.  In the case of go2rtc/Frigate, go2rtc will connect to the RTSP stream and forward it along so that you can record and detect on it.  
+
+## Camera Information
+### Sensor Size
+### Resolution
+### FOV
+### Impact on Night Performance
+### 
+
 ### Media Codecs and Containers
+
+## NVR and Management Options
+Short bit on different methods - Software vs Physical NVR, etc
+### Frigate
+### go2rtc
+### Shinobi
+### BlueIris
+### ZoneMinder
+
