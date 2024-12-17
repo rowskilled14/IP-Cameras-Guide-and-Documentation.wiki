@@ -61,8 +61,18 @@ Exact formatting may change over time, with some cameras containing additional i
 
 ___
 
-# How to contribute:
+# How to benefit from this project:
 
-If you have information not found in this project and would be willing to add it, feel free to do so by creating an issue or editing the wiki directly.  Try to stick to the template above whenever possible.  
+If you're new to IP Cameras or have some general cameras to the topic as a whole, you probably want to check out [this general information guide here.](https://github.com/rowskilled14/IP-Cameras-Guide-and-Documentation/wiki/Beginner's-Overview)  Within this section of the wiki, you will find general beginner information as well as more intermediate guides on CCTV and Surveillance topics as a whole.  It's worth a quick peek if nothing else.
+
+More [intermediate information is available here.](https://github.com/rowskilled14/IP-Cameras-Guide-and-Documentation/wiki/Intermediate-Guide)  This guide focuses on more practical information on how to go about designing and implementing your setup.  It assumes all knowledge from the beginner's Overview is known and understood.
+
+If you just want to see the index of camera information, you can find the bulk of [information for specific cameras here.](https://github.com/rowskilled14/IP-Cameras-Guide-and-Documentation/wiki/Camera-Information)  This section aims to document anything and everything notable for every IP Camera out there.  You can help us contribute with your camera's information (read below).  
+
+___
+
+# How to contribute to this project:
+
+If you have information not found in this project and would be willing to add it, feel free to do so by creating an issue.  Try to stick to the provided template whenever possible when directly contributing.  However, it is better to have *some* information from a camera as opposed to none at all, so any contribution is welcome.  It is of course preferred that contributions follow the templates and are as complete as possible.  
 
 If you have general questions, management suggestions, project scope improvement thoughts, etc - make a discussion post.  
